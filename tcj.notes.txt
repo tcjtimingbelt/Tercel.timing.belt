@@ -1,0 +1,17 @@
+- tcj, 8/16/2008, timing belt has 127 teeth
+
+- per Joe, the springs are a bit too weak (don't exert enough tension).
+  His rule of thumb: tension belt until can only turn it 1/4 turn sideways.
+  The newbie techs in the shop just let the spring tension it, and then
+  when they start the engine it's too loose ==> the belt slaps against
+  the timing belt housing (thwap, thwap, thwap!)
+
+  If too tight, the belt will make a whining sound.  And will wear out the
+  bearings (tension and idler pulley).
+
+  My technique is the best though:  paint (whiteout) a match mark onto the
+  tension pulley, then make sure to tighten it back to the same place.
+
+  This time around, I couldn't tighten it that much.  Left about 1/8" gap
+  b/n whiteout and bolt head.  Hmm, maybe last time I let it run for a while
+  then after 1,000 miles tightened it some more?  Can't remember, was 4 yrs ago.
